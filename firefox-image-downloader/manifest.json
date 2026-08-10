@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Pobieracz zdjęć ze strony",
+  "version": "1.0.0",
+  "description": "Wykrywa obrazy na aktywnej stronie i pozwala pobrać wybrane pliki.",
+  "permissions": ["activeTab", "downloads", "scripting"],
+  "action": {
+    "default_title": "Wybierz zdjęcia do pobrania",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "background": {
+    "scripts": ["background/background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "image-page-downloader@example.local",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  }
+}

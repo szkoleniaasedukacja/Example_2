@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <title>Pobierz zdjęcia</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Zdjęcia na stronie</h1>
+      <label class="select-all">
+        <input type="checkbox" id="select-all" />
+        Zaznacz wszystkie
+      </label>
+    </header>
+    <p id="status" class="status">Skanowanie strony…</p>
+    <ul id="image-list" class="image-list" hidden></ul>
+    <footer>
+      <button type="button" id="download-btn" disabled>Pobierz zaznaczone</button>
+    </footer>
+    <script src="popup.js"></script>
+  </body>
+</html>
